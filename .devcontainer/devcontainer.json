@@ -32,6 +32,56 @@
 			"extensions": [
 				"ms-dotnettools.csdevkit"
 			]
+		},
+		// https://docs.github.com/en/enterprise-cloud@latest/codespaces/managing-your-codespaces/managing-repository-access-for-your-codespaces#setting-additional-repository-permissions
+		"codespaces": {
+			"repositories": {
+				"rtrinh3/Aoc2015Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2016Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2019Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2020Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2022Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2023Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2024Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2025Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				},
+				"rtrinh3/Aoc2026Inputs": {
+					"permissions": {
+						"contents": "write"
+					}
+				}
+			}
 		}
 	}
 
