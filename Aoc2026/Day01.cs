@@ -2,21 +2,26 @@
 
 // https://adventofcode.com/2026/day/1
 // --- Day 1: Dusty Shed ---
-public class Day01(string input) : AocCommon.IAocDay
+public class Day01 : AocCommon.IAocDay
 {
-    public string Part1()
+    private record IdCount(int Id, int Count);
+    private readonly IdCount[] idCounts;
+
+    public Day01(string input)
     {
         var ids = AocCommon.Parsing.IntsPositive(input);
-        var counts = ids.GroupBy(x => x).Select(g => (g.Key, g.Count())).OrderBy(x => x.Item2).ToArray();
-        var answer = counts.TakeLast(3).Aggregate(1, (acc, item) => acc * item.Key);
+        idCounts = ids.GroupBy(x => x).Select(g => new IdCount(g.Key, g.Count())).OrderBy(x => x.Count).ToArray();
+    }
+
+    public string Part1()
+    {        
+        var answer = idCounts.TakeLast(3).Aggregate(1, (acc, item) => acc * item.Id);
         return answer.ToString();
     }
 
     public string Part2()
     {
-        var ids = AocCommon.Parsing.IntsPositive(input);
-        var counts = ids.GroupBy(x => x).Select(g => (g.Key, g.Count())).OrderBy(x => x.Item2).ToArray();
-        var answer = counts.Take(3).Aggregate(1, (acc, item) => acc * item.Key);
+        var answer = idCounts.Take(3).Aggregate(1, (acc, item) => acc * item.Id);
         return answer.ToString();
     }
 }
