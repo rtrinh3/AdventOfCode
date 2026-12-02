@@ -22,3 +22,6 @@
 [submodule "Aoc2025Tests/inputs"]
 	path = Aoc2025Tests/inputs
 	url = ../Aoc2025Inputs.git
+[submodule "Aoc2026Tests/inputs"]
+	path = Aoc2026Tests/inputs
+	url = ../Aoc2026Inputs.git

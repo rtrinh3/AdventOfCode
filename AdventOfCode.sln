@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.8.34309.116
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Aoc2023", "Aoc2023\Aoc2023.csproj", "{E9618F1F-B42F-4E80-9D1A-B9FC6DB21972}"
 EndProject
@@ -39,6 +39,10 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aoc2025", "Aoc2025\Aoc2025.csproj", "{0402D3AF-101D-4D57-80F2-7EB4EA955C1F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aoc2025Tests", "Aoc2025Tests\Aoc2025Tests.csproj", "{10601E61-989C-453E-B435-4BDFE6D91C98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aoc2026", "Aoc2026\Aoc2026.csproj", "{FCEB61EF-945B-4B8E-A76A-BE38B8414593}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aoc2026Tests", "Aoc2026Tests\Aoc2026Tests.csproj", "{12EBC3A1-4AF2-4ED8-9A47-BADCC3469C7B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -114,6 +118,14 @@ Global
 		{10601E61-989C-453E-B435-4BDFE6D91C98}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{10601E61-989C-453E-B435-4BDFE6D91C98}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{10601E61-989C-453E-B435-4BDFE6D91C98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCEB61EF-945B-4B8E-A76A-BE38B8414593}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCEB61EF-945B-4B8E-A76A-BE38B8414593}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCEB61EF-945B-4B8E-A76A-BE38B8414593}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCEB61EF-945B-4B8E-A76A-BE38B8414593}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12EBC3A1-4AF2-4ED8-9A47-BADCC3469C7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12EBC3A1-4AF2-4ED8-9A47-BADCC3469C7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12EBC3A1-4AF2-4ED8-9A47-BADCC3469C7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12EBC3A1-4AF2-4ED8-9A47-BADCC3469C7B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
