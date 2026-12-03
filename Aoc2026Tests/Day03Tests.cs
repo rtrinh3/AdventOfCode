@@ -91,8 +91,7 @@ public class Day03Tests
     {
         var instance = new Day03(File.ReadAllText("inputs/day03-input.txt"));
         var answer = instance.Part1();
-        // Assert.AreEqual("112105312", answer);
-        Assert.Inconclusive(answer);
+        Assert.AreEqual("298", answer);
     }
 
     // [TestMethod()]
