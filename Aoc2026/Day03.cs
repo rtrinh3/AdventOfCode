@@ -1,4 +1,5 @@
 using AocCommon;
+using System.Diagnostics;
 
 namespace Aoc2026;
 
@@ -46,6 +47,29 @@ public class Day03(string input) : IAocDay
 
     public string Part2()
     {
-        throw new NotImplementedException();
+        var grid = new Grid(input, '.');
+        var pointsList = grid.Iterate().Where(x => x.Value == '#').Select(x => x.Position).ToArray();
+        var pointsSet = pointsList.ToHashSet();
+        int counter = 0;
+        for (int i = 0; i < pointsList.Length; i++)
+        {
+            for (int j = 0; j < pointsList.Length; j++)
+            {
+                if (i == j) continue;
+                var pointI = pointsList[i];
+                var pointJ = pointsList[j];
+                var edgeIJ = pointJ - pointI;
+                var nextEdge = edgeIJ.RotatedRight(); // arbitrary rotation, could be Left
+                var pointK = pointI + nextEdge;
+                var pointL = pointJ + nextEdge;
+                if (pointsSet.Contains(pointK) && pointsSet.Contains(pointL))
+                {
+                    counter++;
+                }
+            }
+        }
+        Debug.Assert(counter % 4 == 0);
+        var answer = counter / 4;
+        return answer.ToString();
     }
 }

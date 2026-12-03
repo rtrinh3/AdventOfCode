@@ -163,6 +163,6 @@ public class Day03Tests
     {
         var instance = new Day03(File.ReadAllText("inputs/day03-input.txt"));
         var answer = instance.Part2();
-        Assert.Inconclusive(answer);
+        Assert.AreEqual("1119", answer);
     }
 }
