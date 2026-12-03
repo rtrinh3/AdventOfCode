@@ -94,19 +94,75 @@ public class Day03Tests
         Assert.AreEqual("298", answer);
     }
 
-    // [TestMethod()]
-    // public void Day03_Part2_Example_Test()
-    // {
-    //     var instance = new Day03(File.ReadAllText("inputs/day03-example.txt"));
-    //     var answer = instance.Part2();
-    //     Assert.Inconclusive(answer);
-    // }
+    [TestMethod()]
+    public void Day03_Part2_Example01_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example01.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("1", answer);
+    }
 
-    // [TestMethod()]
-    // public void Day03_Part2_Input_Test()
-    // {
-    //     var instance = new Day03(File.ReadAllText("inputs/day03-input.txt"));
-    //     var answer = instance.Part2();
-    //     Assert.Inconclusive(answer);
-    // }
+    [TestMethod()]
+    public void Day03_Part2_Example11_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example11.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("1", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Example12_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example12.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("1", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Example13_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example13.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("1", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Example14_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example14.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("6", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Example15_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example15.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("6", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Example04_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example04.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("5", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Example16_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-example16.txt"));
+        var answer = instance.Part2();
+        Assert.AreEqual("196", answer);
+    }
+
+    [TestMethod()]
+    public void Day03_Part2_Input_Test()
+    {
+        var instance = new Day03(File.ReadAllText("inputs/day03-input.txt"));
+        var answer = instance.Part2();
+        Assert.Inconclusive(answer);
+    }
 }
