@@ -2,8 +2,8 @@
 
 namespace Aoc2026Tests;
 
-// https://adventofcode.com/2026/day/1
-// --- Day 1: Dusty Shed ---
+// https://adventofcode.com/2026/day/5
+// --- Day 5: Rhythmic Factory ---
 [TestClass()]
 public class Day05Tests
 {
