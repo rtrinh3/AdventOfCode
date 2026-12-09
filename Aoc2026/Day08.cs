@@ -10,7 +10,6 @@ public class Day08 : AocCommon.IAocDay
     private readonly string _seed;
     private readonly int _originalStart;
     private readonly int _length;
-    private readonly List<long> _iterationLengths; // _iterationLengths[i] gives the length of the string at the i_th iteration; _iterationLengths[0], before any iterations, is the length of the seed.
 
     public Day08(string input)
     {
@@ -18,7 +17,6 @@ public class Day08 : AocCommon.IAocDay
         _seed = parse.Groups[1].Value;
         _originalStart = int.Parse(parse.Groups[2].ValueSpan);
         _length = int.Parse(parse.Groups[3].ValueSpan);
-        _iterationLengths = [_seed.Length];
     }
 
     public string Part1()
@@ -47,18 +45,13 @@ public class Day08 : AocCommon.IAocDay
 
     private int GetSourceIndex(long index)
     {
-        while (_iterationLengths[^1] < index)
-        {
-            _iterationLengths.Add(_iterationLengths[^1] + _iterationLengths.Count);
-        }
         while (index > _seed.Length)
         {
-            var iteration = _iterationLengths.BinarySearch(index);
-            if (iteration < 0)
-            {
-                iteration = ~iteration;
-            }
-            var iterationLength = _iterationLengths[iteration];
+            // index = _seed.Length + iteration*(iteration+1)/2 => iteration**2 + iteration - 2*(index-_seed.Length) = 0, solve for iteration
+            var c = -2 * (index - _seed.Length);
+            var root = (-1 + Math.Sqrt(1 - 4 * c)) / 2; // Quadratic formula
+            var iteration = (long)Math.Ceiling(root);
+            var iterationLength = _seed.Length + iteration * (iteration + 1) / 2;
             var distance = iterationLength - index;
             var source = iteration + distance;
             index = source;
