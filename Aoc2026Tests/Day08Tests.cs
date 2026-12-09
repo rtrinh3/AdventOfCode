@@ -36,6 +36,6 @@ public class Day08Tests
     {
         var instance = new Day08(File.ReadAllText("inputs/day08-input.txt"));
         var answer = instance.Part2();
-        Assert.AreEqual("", answer);
+        Assert.AreEqual("tsvcwshgcdcwshgt", answer);
     }
 }
