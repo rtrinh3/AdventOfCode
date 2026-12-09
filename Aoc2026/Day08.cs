@@ -38,14 +38,14 @@ public class Day08 : AocCommon.IAocDay
         StringBuilder answer = new();
         for (int i = 0; i < _length; i++)
         {
-            var originalIndex = GetOriginalIndex(start + i);
-            char seedChar = _seed[(int)originalIndex - 1];
+            var sourceIndex = GetSourceIndex(start + i);
+            char seedChar = _seed[sourceIndex - 1];
             answer.Append(seedChar);
         }
         return answer.ToString();
     }
 
-    private long GetOriginalIndex(long index)
+    private int GetSourceIndex(long index)
     {
         while (_iterationLengths[^1] < index)
         {
@@ -63,6 +63,6 @@ public class Day08 : AocCommon.IAocDay
             var source = iteration + distance;
             index = source;
         }
-        return index;
+        return (int)index;
     }
 }

@@ -2,8 +2,8 @@
 
 namespace Aoc2026Tests;
 
-// https://adventofcode.com/2026/day/6
-// --- Day 6: Obscured Airfield ---
+// https://adventofcode.com/2026/day/8
+// --- Day 8: Word Pass ---
 [TestClass()]
 public class Day08Tests
 {
